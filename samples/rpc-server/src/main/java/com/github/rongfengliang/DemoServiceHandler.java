@@ -43,7 +43,7 @@ public class DemoServiceHandler extends AbstractServiceHandler<DemoMessage> impl
         // Default handler - processes requests when no specific action is specified
         log.info("Received message: {}, headers: {}", message,  headers);
         try {
-            Thread.sleep(10000);
+            Thread.sleep(2000);
         } catch (InterruptedException e) {
             log.error("Error sleeping", e);
         }

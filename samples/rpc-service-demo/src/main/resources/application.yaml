@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: nats-spring-boot-demo
+nats:
+  spring:
+    server: nats://10.16.10.109:24222
+    connection-name: "${spring.application.name}.${random.uuid}"
